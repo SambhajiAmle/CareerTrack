@@ -578,7 +578,7 @@ Search, filter and sort job applications by company, position, status, job type 
 
 ### Demo Video
 
-The demonstration video will be added before final assessment submission.
+[Watch CareerTrack Application Demo](https://drive.google.com/file/d/1eYEQ5ttm0GRgu-xinGSRRoAuom_rdg6k/view?usp=sharing)
 
 ## Author
 
